@@ -12,17 +12,18 @@ JLPT Vocabulary Quiz drills the vocabulary of the Japanese Language Proficiency 
 
 It is my second Unity project, built soon after Kana Memory, and it ran on Google Play for about two years as a test app. I took it down because the constant updates required by changing Google policies were not worth the maintenance for a small side project. The source is kept here as a record of the project.
 
-![The menu with level toggles, custom range and quiz options](preview1.png)
-
-*The menu: pick levels or a custom range, the number of questions and what to show.*
-
-![A quiz question with five answer choices](preview2.png)
-
-*A quiz question with five answer choices and the running score.*
-
-![The vocabulary list of the selected levels](preview3.png)
-
-*The vocabulary list for the selected levels: kanji, furigana, romaji and meaning.*
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="preview1.png" width="100%" alt="The menu with level toggles, custom range and quiz options"></td>
+    <td width="33%" align="center"><img src="preview2.png" width="100%" alt="A quiz question with five answer choices"></td>
+    <td width="33%" align="center"><img src="preview3.png" width="100%" alt="The vocabulary list of the selected levels"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><i>The menu: pick levels or a custom range, the number of questions and what to show.</i></sub></td>
+    <td align="center"><sub><i>A quiz question with five answer choices and the running score.</i></sub></td>
+    <td align="center"><sub><i>The vocabulary list for the selected levels: kanji, furigana, romaji and meaning.</i></sub></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -79,4 +80,4 @@ Because the Google Mobile Ads plugin is not included, `Ads.cs` shows compile err
 
 ---
 
-Copyright (c) 2026 TheAlmightyLootius. All rights reserved.
+All rights reserved.
