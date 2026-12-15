@@ -53,6 +53,8 @@ ExportedObj/
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
+*.keystore
+*.keystore.meta
 
 # Unity3D generated file on crash reports
 sysinfo.txt
@@ -73,3 +75,13 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Signing keys and service configs
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
+
+/[Aa]ssets/GoogleMobileAds*
+/[Aa]ssets/PlayServicesResolver*
+/[Aa]ssets/Plugins*
